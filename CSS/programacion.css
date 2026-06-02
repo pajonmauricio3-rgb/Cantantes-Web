@@ -1,0 +1,276 @@
+body{
+    background-image: url(festival.webp);
+}
+header {
+  background: linear-gradient(135deg, #0f2027, #203a43, #2c5364); 
+  color: white;
+  padding: 25px 40px;
+  border-radius: 0 0 25px 25px;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.4);
+  display: flex;
+  flex-direction: column; 
+  align-items: center; 
+  text-align: center;
+  font-family: "Poppins", sans-serif;
+}
+
+header h1 {
+  font-family: "Orbitron", sans-serif; 
+  font-size: 3rem;
+  color: black;
+  text-transform: uppercase;
+  letter-spacing: 4px;
+  margin-bottom: 15px;
+  text-shadow: 0 0 10px #fffdfd, 0 0 20px #fffafb; 
+}
+header h2 {
+    font-family: 'Montserrat', sans-serif;
+    font-size: 32px;           
+    color: #000000;            
+    text-align: center;       
+    margin-top: 10px;           
+    letter-spacing: 2px;       
+    font-weight: 700;           
+    text-shadow: 2px 2px 5px rgb(255, 255, 255); 
+}
+
+nav {
+  display: flex;
+  gap: 30px;
+}
+
+nav a {
+  color: #fff;
+  text-decoration: none;
+  font-weight: bold;
+  transition: 0.3s ease;
+}
+
+nav a:hover {
+  color: #0a19ee;
+  transform: scale(1.1);
+}
+
+main {
+  max-width: 900px;
+  margin: 60px auto;
+  padding: 30px;
+  background: #121212; 
+  color: #f0f0f0;
+  border-radius: 20px;
+  box-shadow: 0 0 20px rgba(255, 255, 255, 0.973); 
+  font-family: "Poppins", sans-serif;
+}
+
+main h2 {
+  text-align: center;
+  color: #ffffff; 
+  font-size: 2rem;
+  text-transform: uppercase;
+  letter-spacing: 3px;
+  margin-bottom: 25px;
+  text-shadow: 0 0 8px #020101;
+}
+
+article {
+  margin-bottom: 40px;
+  background: rgba(255, 255, 255, 0.05);
+  padding: 20px 25px;
+  border-radius: 15px;
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+article:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 0 15px rgba(51, 221, 35, 0.5);
+}
+
+article h3 {
+  color: #f6fa20;
+  font-size: 1.6rem;
+  text-align: center;
+  margin-bottom: 10px;
+  text-shadow: 0 0 6px #2908e4;
+}
+
+article p {
+  line-height: 1.6;
+  text-align: justify;
+  color: #e0e0e0;
+  font-size: 1rem;
+  padding: 0 10px;
+}
+
+#descripcionDeFreddy,
+#descripcionDeBrunoMars,
+#descripcionDeShakira {
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    font-size: 16px;
+    line-height: 1.6;
+    padding: 20px;
+    margin: 20px auto;
+    width: 80%;
+    border-radius: 10px;
+    box-shadow: 0 4px 8px rgba(0,0,0,0.1);
+}
+
+#descripcionDeFreddy {
+    background-color: #f0f8ff;      
+    border-left: 6px solid #1e90ff; 
+    color: #333;
+}
+
+#descripcionDeBrunoMars {
+    background-color: #fffaf0;       
+    border-left: 6px solid #ff8c00;  
+    color: #333;
+}
+
+#descripcionDeShakira {
+    background-color: #f9f9f9;       
+    border-left: 6px solid #f06292;  
+    color: #333;
+}
+hr {
+  border: none;
+  height: 1px;
+  background: linear-gradient(to right, transparent, #ff4081, transparent);
+  margin: 30px 0;
+  opacity: 0.5;
+}
+
+table {
+  border-collapse: collapse;
+  width: 85%;
+  margin: 60px auto;              
+  font-family: 'Poppins', sans-serif; 
+  font-size: 1.15em;              
+  text-align: center;
+  background-color: #1c1c1c;
+  color: #f1f1f1;
+  border-radius: 15px;
+  overflow: hidden;
+  box-shadow: 0 6px 20px rgba(0, 0, 0, 0.5);
+}
+
+thead {
+  background: linear-gradient(90deg, #ff0066, #ffcc00);
+  color: #fff;
+  font-weight: 600;
+  letter-spacing: 1px;
+  text-transform: uppercase;
+  font-family: 'Poppins', sans-serif;
+}
+
+th, td {
+  padding: 18px 25px;
+  border-bottom: 1px solid rgba(255, 255, 255, 0.15);
+  font-family: 'Poppins', sans-serif; 
+  color: #f1f1f1;
+}
+
+tbody tr:hover {
+  background-color: rgba(255, 255, 255, 0.1);
+  transform: scale(1.01);
+  transition: all 0.3s ease;
+}
+
+tbody tr:last-child td {
+  border-bottom: none;
+}
+
+#fondodeinformaciondelascomidas {
+  background: linear-gradient(135deg, #ff8c00, #ff2e63);
+  color: #fff;
+  padding: 40px;
+  border-radius: 20px;
+  width: 80%;
+  margin: 60px auto;
+  box-shadow: 0 6px 20px rgba(0, 0, 0, 0.4);
+  font-family: 'Poppins', sans-serif;
+  text-align: left;
+}
+
+#InformacionSobreObjetosYPrecios {
+  text-align: center;
+  font-size: 1.8em;
+  margin-bottom: 25px;
+  letter-spacing: 1px;
+  font-weight: 700;
+  text-transform: uppercase;
+  color: #000000;
+  text-shadow: 2px 2px 6px rgba(0, 0, 0, 0.4);
+  text-decoration: underline;
+}
+
+#fondodeinformaciondelascomidas ul,
+#fondodeinformaciondelascomidas ol {
+  margin: 15px 0 15px 40px;
+  font-size: 1.1em;
+  line-height: 1.6;
+}
+
+#fondodeinformaciondelascomidas li {
+    margin-bottom: 8px;
+    transition: transform 0.2s ease, color 0.2s ease;
+    font-size: 1.3em;
+    color: #212027;
+}
+
+#fondodeinformaciondelascomidas li:hover {
+  transform: scale(1.05);
+  color: #ffffff;
+}
+
+#fondodeinformaciondelascomidas strong {
+  color: #211777;
+  font-weight: 700;
+}
+
+footer {
+    background-color: #1c1c1c;          
+    color: #ffffff;                    
+    text-align: center;                  
+    padding: 20px 0;                     
+    font-family: 'Poppins', sans-serif; 
+    font-size: 1.2em;                   
+    letter-spacing: 1px;                
+    text-transform: uppercase;           
+    box-shadow: 0 -4px 10px rgba(0,0,0,0.3); 
+}
+
+footer p:hover {
+    color: #ffffff;                    
+    transform: scale(1.10);             
+    transition: all 0.3s ease;
+    font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+}
+
+section figure h3{
+    font-family: 'Poppins', sans-serif; 
+    font-weight: 1000;                   
+    color: #000000;                     
+    text-align: center;
+}
+#fondoDeLasImagenes{
+    background-color: rgb(177, 183, 184);
+    border-radius: 10px;
+}
+.artistas {
+  display: flex;            
+  justify-content: center;  
+  gap: 5px;               
+  text-align: center;       
+}
+
+.artista img {
+  width: 220px;               
+  height: 280px;                
+  object-fit: cover;            
+  border-radius: 10px;          
+  transition: transform 0.3s;
+}
+
+.artista img:hover {
+  transform: scale(1.05);       
+}
